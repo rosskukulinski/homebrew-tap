@@ -6,7 +6,7 @@ brew install rosskukulinski/tap/tspages
 
 | Formula | Project |
 |---|---|
-| `tspages` | [Tailscale Pages](https://github.com/rosskukulinski/tailscale-pages): GitHub Pages for your tailnet |
+| `tspages` | [tspages](https://github.com/rosskukulinski/tspages): GitHub Pages for your tailnet |
 
 Formulae are written by each project's release workflow when a release is
 published (for tspages, `scripts/brew-formula.sh` via
