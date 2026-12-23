@@ -3,7 +3,6 @@
 class Tspages < Formula
   desc "GitHub Pages for your tailnet: private static sites over Tailscale"
   homepage "https://github.com/rosskukulinski/tailscale-pages"
-  version "0.1.0"
   license "BSD-3-Clause"
 
   on_macos do
